@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trailmakers Hiring Challenge - HackerRank</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Notification -->
+    <div class="header-notification" id="cookie-banner">
+        <span>We use cookies to ensure you have the best browsing experience on our website. Please read our <a href="#">cookie policy</a> for more information about how we use cookies.</span>
+        <button id="accept-cookies">OK</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">
+                    <div class="logo-icon-wrapper">
+                        <i class="fa-solid fa-h"></i>
+                    </div>
+                    <span class="logo-text">HackerRank</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#prizes">Prizes</a></li>
+                <li><a href="#rules">Rules</a></li>
+                <li><a href="#scoring">Scoring</a></li>
+                <li><button class="btn-signup" onclick="window.location.href='signup.html'">Sign Up</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Trailmakers Hiring Challenge</h1>
+            <p>Trailmakers is an Adventure Sports company, exploring Trails in the mountains and organizing Treks</p>
+            <p class="dates">Mar 26 2026, 12:00 am IST to Mar 30 2026, 12:00 am IST</p>
+            <button class="btn-primary" onclick="window.location.href='signup.html'">Sign Up</button>
+        </div>
+    </header>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <p>Ends in</p>
+        <div class="countdown-timer" id="countdown">
+            <div class="time-box"><span id="days">00</span><small>days</small></div>
+            <div class="time-box"><span id="hours">00</span><small>hrs</small></div>
+            <div class="time-box"><span id="minutes">00</span><small>mins</small></div>
+            <div class="time-box"><span id="seconds">00</span><small>secs</small></div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="content-container">
+        <!-- About Section -->
+        <section id="about" class="content-section text-center">
+            <h2>About</h2>
+            <br>
+            <p style="color: #666; font-size: 1.1rem; line-height: 1.6;">This Hiring Challenge is the first step towards working in a fase paced environment for the Trailmakers.</p>
+        </section>
+
+        <!-- Prizes Section -->
+        <section id="prizes" class="content-section text-center bg-light-gray">
+            <h2>Prizes</h2>
+            <br>
+            <p style="color: #666; font-size: 1.1rem; line-height: 1.6;">Contestants who can clear the first round will move towards the second round.</p>
+        </section>
+
+        <!-- Rules Section -->
+        <section id="rules" class="content-section">
+            <h2 class="text-center">Rules</h2>
+            <br>
+            <div class="rules-container">
+                <ul class="styled-list">
+                    <li>The creator of this contest is solely responsible for setting and communicating the eligibility requirements associated with prizes awarded to participants, as well as for procurement and distribution of all prizes. The contest creator holds HackerRank harmless from and against any and all claims, losses, damages, costs, awards, settlements, orders, or fines.</li>
+                    <li>Code directly from our platform, which supports over 30 languages. Learn more <a href="#" style="color: #007bff; text-decoration: none;">here</a>.</li>
+                    <li>Solve as many problems as you can</li>
+                    <li>You can use any programming language to solve the problems</li>
+                    <li><strong>Plagiarised solutions will be disqualified</strong></li>
+                    <li><strong>Solutions copied from GPT will disqualify and blacklist the candidate</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Scoring Section -->
+        <section id="scoring" class="content-section bg-light-gray">
+            <h2 class="text-center">Scoring</h2>
+            <br>
+            <div class="rules-container">
+                <ul class="styled-list">
+                    <li>Each challenge has a pre-determined score.</li>
+                    <li>A participant's score depends on the number of test cases a participant's code submission successfully passes.</li>
+                    <li>Partial scoring is allowed, it depends on your solution</li>
+                    <li>If a participant submits more than one solution per challenge, then the participant’s score will reflect the highest score achieved. In a game challenge, the participant’s score will reflect the last code submission.</li>
+                    <li>Participants are ranked by score. If two or more participants achieve the same score, then the tie is broken by the total time taken to submit the last solution resulting in a higher score</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Bottom CTA -->
+        <section class="bottom-cta text-center" style="padding: 60px 20px;">
+            <h2 style="font-weight: 400; font-size: 2rem;">Sign up for Trailmakers Hiring Challenge now.</h2>
+            <br>
+            <button class="btn-primary" onclick="window.location.href='signup.html'">Sign Up</button>
+            <p style="margin-top: 50px; font-size: 14px; color: #555;">Not a genuine coding contest? <a href="#" style="color: #555; text-decoration: underline;">Report here</a></p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>DEVELOPERS</h4>
+                    <ul>
+                        <li><a href="#">Scoring Environment</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">For Schools</a></li>
+                        <li><a href="#">Sign up</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>COMPANIES</h4>
+                    <ul>
+                        <li><a href="#">Solutions</a></li>
+                        <li><a href="#">Customers</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Try for Free</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>RESOURCES</h4>
+                    <ul>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Videos</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-right">
+                <div class="footer-logo">
+                    <div class="logo-icon-wrapper-footer">
+                        <i class="fa-solid fa-h"></i>
+                    </div>
+                </div>
+                <p>+91 8880811222</p>
+                <p>&copy; 2026 HackerRank</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

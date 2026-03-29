@@ -1,0 +1,306 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #fff;
+    color: #39424e;
+    min-height: 100vh;
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    color: #097bbf;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Split Layout */
+.split-layout {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Left Panel */
+.left-panel {
+    flex: 1;
+    background-color: #0e141e; /* Dark theme */
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Earth_with_latitude_and_longitude_lines.svg/512px-Earth_with_latitude_and_longitude_lines.svg.png'); /* Placeholder global map */
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: overlay;
+    color: white;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-content {
+    max-width: 400px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.h-icon {
+    width: 25px;
+    height: 25px;
+    background-color: white;
+    mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 4h4v6h8V4h4v16h-4v-6H8v6H4z"/></svg>') no-repeat center / contain;
+    -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 4h4v6h8V4h4v16h-4v-6H8v6H4z"/></svg>') no-repeat center / contain;
+}
+.green-square {
+    width: 25px;
+    height: 25px;
+    background-color: #00ea64;
+    margin-left: 2px;
+}
+
+.welcome-text h2 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #e4e6e8;
+    margin-bottom: 5px;
+}
+.welcome-text h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.welcome-text p {
+    font-size: 14px;
+    color: #8c9bad;
+    margin-bottom: 25px;
+}
+.know-more {
+    color: #00ea64;
+    font-size: 14px;
+    font-weight: 600;
+}
+.know-more:hover {
+    color: #00ea64;
+    text-decoration: underline;
+}
+
+/* Right Panel */
+.right-panel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+}
+
+.form-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #39424e;
+    margin-bottom: 10px;
+}
+.form-header p {
+    font-size: 14px;
+    color: #5b6771;
+    margin-bottom: 30px;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 13px 15px;
+    font-size: 15px;
+    border: 1px solid #d3dce6;
+    border-radius: 4px;
+    color: #39424e;
+    transition: all 0.2s ease;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #097bbf;
+}
+input[type="text"].error,
+input[type="email"].error,
+input[type="password"].error {
+    border-color: #d32f2f;
+}
+input::placeholder {
+    color: #8c9bad;
+}
+
+.error-message {
+    color: #d32f2f;
+    font-size: 12px;
+    margin-top: 5px;
+    display: none;
+}
+.error-message.active {
+    display: block;
+}
+
+/* Terms Checkbox */
+.terms-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+.checkbox-container {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+    padding-left: 28px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #5b6771;
+    user-select: none;
+}
+.checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+.checkmark {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    height: 18px;
+    width: 18px;
+    background-color: #fff;
+    border: 1px solid #d3dce6;
+    border-radius: 3px;
+}
+.checkbox-container:hover input ~ .checkmark {
+    border-color: #097bbf;
+}
+.checkbox-container input:checked ~ .checkmark {
+    background-color: #097bbf;
+    border-color: #097bbf;
+}
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+.checkbox-container input:checked ~ .checkmark:after {
+    display: block;
+}
+.checkbox-container .checkmark:after {
+    left: 5px;
+    top: 1px;
+    width: 4px;
+    height: 9px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.terms-text {
+    line-height: 1.5;
+}
+
+/* Buttons */
+.btn-signup {
+    width: 100%;
+    padding: 14px;
+    background-color: #b3b2c1; /* Disabled state color based on image */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: not-allowed;
+    transition: background-color 0.2s;
+}
+.btn-signup.active {
+    background-color: #00ea64;
+    cursor: pointer;
+}
+.btn-signup.active:hover {
+    background-color: #00c754;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 25px 0;
+    color: #8c9bad;
+    font-size: 14px;
+}
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #d3dce6;
+}
+.divider span {
+    padding: 0 10px;
+}
+
+.btn-google {
+    width: 100%;
+    padding: 13px;
+    background-color: #fff;
+    border: 1px solid #d3dce6;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #39424e;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.2s;
+}
+.btn-google img {
+    height: 18px;
+}
+.btn-google:hover {
+    background-color: #f9f9f9;
+}
+
+.success-message {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .split-layout {
+        flex-direction: column;
+    }
+    .left-panel {
+        padding: 30px 20px;
+        min-height: 250px;
+    }
+}

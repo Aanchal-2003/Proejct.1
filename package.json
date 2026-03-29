@@ -1,0 +1,12 @@
+{
+  "name": "trailmakers-challenge",
+  "version": "1.0.0",
+  "description": "Trailmakers Hiring Challenge Static Template",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y live-server ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

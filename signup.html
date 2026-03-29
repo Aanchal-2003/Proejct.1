@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - HackerRank</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="signup-style.css">
+</head>
+<body>
+    <div class="split-layout">
+        <div class="left-panel">
+            <div class="left-content">
+                <div class="logo">
+                    <div class="h-icon"></div>
+                    <div class="green-square"></div>
+                </div>
+                <div class="welcome-text">
+                    <h2>Welcome to</h2>
+                    <h1>HackerRank Community</h1>
+                    <p>Home to 26 Million developers worldwide</p>
+                    <a href="#" class="know-more">Know more</a>
+                </div>
+            </div>
+            <!-- Cookie banner for consistency on top if needed, but not in screenshot. Will skip. -->
+        </div>
+        
+        <div class="right-panel">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Create a HackerRank account</h2>
+                    <p>Be part of a 26 million-strong community of developers</p>
+                </div>
+                
+                <form id="signupForm" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="fullName" name="fullName" placeholder="Full Name" required>
+                        <div class="error-message" id="fullNameError">Full name is required.</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                        <div class="error-message" id="emailError">Valid email is required.</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="password" id="password" name="password" placeholder="Your password" required>
+                        <div class="error-message" id="passwordError">Password is required.</div>
+                    </div>
+                    
+                    <div class="form-group terms-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="termsControl">
+                            <span class="checkmark"></span>
+                            <span class="terms-text">I agree to HackerRank's <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</span>
+                        </label>
+                        <div class="error-message" id="termsError">You must agree to the terms.</div>
+                    </div>
+                    
+                    <button type="submit" class="btn-signup" id="submitBtn">Sign up</button>
+                    
+                    <div class="divider">
+                        <span>or</span>
+                    </div>
+                    
+                    <button type="button" class="btn-google">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google G">
+                        Continue with Google
+                    </button>
+                </form>
+                
+                <div id="successMessage" class="success-message" style="display: none;">
+                    Account created successfully!
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="signup-script.js"></script>
+</body>
+</html>
